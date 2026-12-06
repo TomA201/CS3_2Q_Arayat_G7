@@ -1,21 +1,18 @@
 class Phonebook:
     contactlist = []
 
-    def add(self):
-        name = input("Enter Contact Name: ")
-        phonenumber = input("Enter Contact Phone Number: ")
-        address = input("Enter Contact Address: ")
-        zipcode = input("Enter Contact ZIP Code: ")
-        dateadded = input("Enter Date Today: ")
-        addedcontact = Contact(name,phonenumber,address,zipcode,dateadded)
+    def add(self, addedcontact):
         self.contactlist.append(addedcontact)
-        print("Contact {name} has been added.")
 
-    def getByContactName(self):
-        name = input("What is the name of the Contact?")
+    def getByContactName(self, nametobesearched):
         for i in self.contactlist:
-            if i.name == name:
-                print(i)
+            if i.name == nametobesearched:
+                print(f"Contact {nametobesearched}'s details: ")
+                print(f"Name: {i.name}")
+                print(f"Phonenumber: {i.phonenumber}")
+                print(f"Address: {i.address}")
+                print(f"ZIPCode: {i.zipcode}")
+                print(f"Date added: {i.dateadded}")
             elif i not in self.contactlist:
                 print("This contact is not in your phonebook")
 
@@ -24,14 +21,17 @@ class Phonebook:
             print(i)
             print("")
 
-    def removeByContactName(self):
-        name = input("What is the name of the Contact?")
+    def removeByContactName(self, nametobesearched):
         for i in self.contactlist:
-            if i.name == name:
+            if i.name == nametobesearched:
                self.contactlist.remove(i)
-               print(f"Contact {name} has been removed.")
+               print(f"Contact {nametobesearched} has been removed.")
             elif i not in self.contactlist:
                 print("This contact is not in your phonebook")
+
+    def count(self):
+        print("Contacts in Phonebook: " + str(len(self.contactlist)))
+                
 
     def count(self):
         print("Contacts in Phonebook: " + str(len(self.contactlist)))
