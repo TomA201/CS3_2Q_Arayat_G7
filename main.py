@@ -35,9 +35,8 @@ while x > 0:
         Phonebook.count()
         print("")
 
-    else:
-        newaction = input("You may have put an invalid input or you have finished your action would you like to do another action?")
-        if newaction.lower() == "yes":
-            x = 1
-        if newaction.lower() == "no":
-            x = 0
+    newaction = input("You may have put an invalid input or you have finished your action would you like to do another action?")
+    if newaction.lower() == "yes":
+        x = 1
+    if newaction.lower() == "no":
+        x = 0
