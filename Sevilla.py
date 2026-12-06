@@ -1,4 +1,5 @@
 # for da contact inner class
+# Hyrall Sevilla
 class Contact:
     def __init__(self, name, phonenumber, address, zipcode, dateadded):
         self.name = name
