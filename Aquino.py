@@ -30,9 +30,6 @@ class Phonebook:
             elif i not in self.contactlist:
                 print("This contact is not in your phonebook")
 
-    def count(self):
-        print("Contacts in Phonebook: " + str(len(self.contactlist)))
-                
-
+            
     def count(self):
         print("Contacts in Phonebook: " + str(len(self.contactlist)))
